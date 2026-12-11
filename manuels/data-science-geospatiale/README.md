@@ -26,12 +26,22 @@ PDF de la partie 0 (43 pages, avec les sorties et les solutions des exercices im
 PDF de la partie 1 (38 pages) : [`pdf/Partie1_Donnees_geospatiales.pdf`](pdf/Partie1_Donnees_geospatiales.pdf).
 Les chapitres 1.2 et 1.3 lisent les images Sentinel-2 et le MNT Copernicus directement dans le cloud : il faut une connexion internet.
 
+## Partie 2 · Passer à l'échelle
+
+| Chapitre | Notebook | Colab |
+| --- | --- | --- |
+| 4 Dask et les cubes de données | [`2.1_Dask_cubes_de_donnees`](notebooks/2.1_Dask_cubes_de_donnees.ipynb) | [ouvrir](https://colab.research.google.com/github/earthai-tech/lab-courses/blob/main/manuels/data-science-geospatiale/notebooks/2.1_Dask_cubes_de_donnees.ipynb) |
+| 5 Le calcul haute performance (HPC) | [`2.2_Calcul_haute_performance`](notebooks/2.2_Calcul_haute_performance.ipynb) | [ouvrir](https://colab.research.google.com/github/earthai-tech/lab-courses/blob/main/manuels/data-science-geospatiale/notebooks/2.2_Calcul_haute_performance.ipynb) |
+
+PDF de la partie 2 (24 pages) : [`pdf/Partie2_Passer_a_l_echelle.pdf`](pdf/Partie2_Passer_a_l_echelle.pdf).
+Le chapitre 5 ne demande pas de compte sur un supercalculateur : les mesures sont fournies.
+
 Chaque chapitre suit le même plan : le problème, ce qu'il faut savoir, la méthode pas à pas, lire et
 vérifier le résultat, les erreurs fréquentes, six exercices avec vérification automatique (✅), une
 fiche mémo et des lectures. Les données sont petites (moins de 1 Mo) et décrites dans
 [`data/README.md`](data/README.md).
 
-Les parties suivantes (passage à l'échelle, apprentissage et incertitude,
+Les parties suivantes (apprentissage et incertitude,
 visualisation, études de cas) viendront au fil du cours.
 
 © 2026 Kouao Laurent Kouadio. Libre pour l'usage pédagogique ; pas d'usage commercial.
