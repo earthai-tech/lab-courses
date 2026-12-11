@@ -15,12 +15,23 @@ Google Colab ou Jupyter ; un PDF rassemble les chapitres pour la lecture et l'im
 PDF de la partie 0 (43 pages, avec les sorties et les solutions des exercices impairs) :
 [`pdf/Partie0_Python_a_partir_de_zero.pdf`](pdf/Partie0_Python_a_partir_de_zero.pdf).
 
+## Partie 1 · Les données géospatiales
+
+| Chapitre | Notebook | Colab |
+| --- | --- | --- |
+| 1.1 Science des données et Big Data géospatial | [`1.1_Big_Data_geospatial`](notebooks/1.1_Big_Data_geospatial.ipynb) | [ouvrir](https://colab.research.google.com/github/earthai-tech/lab-courses/blob/main/manuels/data-science-geospatiale/notebooks/1.1_Big_Data_geospatial.ipynb) |
+| 1.2 Trouver et lire les images dans le cloud (STAC, COG) | [`1.2_STAC_COG_images_cloud`](notebooks/1.2_STAC_COG_images_cloud.ipynb) | [ouvrir](https://colab.research.google.com/github/earthai-tech/lab-courses/blob/main/manuels/data-science-geospatiale/notebooks/1.2_STAC_COG_images_cloud.ipynb) |
+| 1.3 Vecteur et raster ensemble | [`1.3_Vecteur_et_raster`](notebooks/1.3_Vecteur_et_raster.ipynb) | [ouvrir](https://colab.research.google.com/github/earthai-tech/lab-courses/blob/main/manuels/data-science-geospatiale/notebooks/1.3_Vecteur_et_raster.ipynb) |
+
+PDF de la partie 1 (38 pages) : [`pdf/Partie1_Donnees_geospatiales.pdf`](pdf/Partie1_Donnees_geospatiales.pdf).
+Les chapitres 1.2 et 1.3 lisent les images Sentinel-2 et le MNT Copernicus directement dans le cloud : il faut une connexion internet.
+
 Chaque chapitre suit le même plan : le problème, ce qu'il faut savoir, la méthode pas à pas, lire et
 vérifier le résultat, les erreurs fréquentes, six exercices avec vérification automatique (✅), une
 fiche mémo et des lectures. Les données sont petites (moins de 1 Mo) et décrites dans
 [`data/README.md`](data/README.md).
 
-Les parties suivantes (données géospatiales, passage à l'échelle, apprentissage et incertitude,
+Les parties suivantes (passage à l'échelle, apprentissage et incertitude,
 visualisation, études de cas) viendront au fil du cours.
 
 © 2026 Kouao Laurent Kouadio. Libre pour l'usage pédagogique ; pas d'usage commercial.
