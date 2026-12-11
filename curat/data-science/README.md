@@ -15,7 +15,7 @@ Page du cours (diapositives après saisie du code de classe) : **https://www.lko
 | S7 | Cartographie interactive et tableaux de bord | [`TP7_Carte_interactive_Abidjan`](notebooks/TP7_Carte_interactive_Abidjan.ipynb) |
 | S8 | Produits de télédétection et incertitude | [`TP8_Incertitude_calibration`](notebooks/TP8_Incertitude_calibration.ipynb) |
 | S9 | Calcul distribué : Dask, Spark, HPC | [`TP9_Soumettre_mesurer_expliquer`](notebooks/TP9_Soumettre_mesurer_expliquer.ipynb) |
-| S10 | Études de cas et mini-projets | [`MiniProjet_modele`](notebooks/MiniProjet_modele.ipynb) |
+| S10 | Études de cas et mini-projets | [`TP10_Etudes_de_cas_Cote_d_Ivoire`](notebooks/TP10_Etudes_de_cas_Cote_d_Ivoire.ipynb), [`MiniProjet_modele`](notebooks/MiniProjet_modele.ipynb) |
 
 **Connexion Internet nécessaire** : les TP lisent les images Sentinel-2 (Earth Search, STAC), ESA WorldCover et geoBoundaries directement en ligne, sans tout télécharger.
 
