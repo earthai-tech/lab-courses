@@ -10,7 +10,7 @@ Page du cours (diapositives après saisie du code de classe) : **https://www.lko
 | S2 | Formats cloud-native et catalogues STAC | [`TP2_Abidjan_STAC_COG`](notebooks/TP2_Abidjan_STAC_COG.ipynb) |
 | S3 | Raster et vecteur : GeoPandas, rioxarray | [`TP3_Tonkpi_pente_zonale`](notebooks/TP3_Tonkpi_pente_zonale.ipynb) |
 | S4 | Dask et séries temporelles d'images | [`TP4_Dask_NDVI_Tai`](notebooks/TP4_Dask_NDVI_Tai.ipynb) |
-| S5 | Apprentissage automatique et validation spatiale | [`TP5_Yamoussoukro_RF_validation_spatiale`](notebooks/TP5_Yamoussoukro_RF_validation_spatiale.ipynb) |
+| S5 | Apprentissage automatique et validation spatiale | [`TP5_Yamoussoukro_RF_validation_spatiale`](notebooks/TP5_Yamoussoukro_RF_validation_spatiale.ipynb), [`TP5b_CNN_Yamoussoukro`](notebooks/TP5b_CNN_Yamoussoukro.ipynb) |
 | S6 | Principes de visualisation | [`TP6_Reparer_trois_graphiques`](notebooks/TP6_Reparer_trois_graphiques.ipynb) |
 | S7 | Cartographie interactive et tableaux de bord | [`TP7_Carte_interactive_Abidjan`](notebooks/TP7_Carte_interactive_Abidjan.ipynb) |
 | S8 | Produits de télédétection et incertitude | [`TP8_Incertitude_calibration`](notebooks/TP8_Incertitude_calibration.ipynb) |

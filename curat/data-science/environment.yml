@@ -37,5 +37,8 @@ dependencies:
       - odc-stac
       # Apprentissage automatique
       - scikit-learn
+      # Reseaux de neurones (S5, TP 5b) ; la version CPU suffit :
+      # pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - torch
       # Diagrammes d'incertitude (KOUADIO, paquet k-diagram)
       - k-diagram
