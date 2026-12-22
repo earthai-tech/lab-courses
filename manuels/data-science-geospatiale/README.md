@@ -62,6 +62,6 @@ vérifier le résultat, les erreurs fréquentes, six exercices avec vérificatio
 fiche mémo et des lectures. Les données sont petites (moins de 3 Mo) et décrites dans
 [`data/README.md`](data/README.md).
 
-La partie suivante (études de cas) viendront au fil du cours.
+La partie suivante (études de cas) viendra au fil du cours.
 
 © 2026 Kouao Laurent Kouadio. Libre pour l'usage pédagogique ; pas d'usage commercial.
