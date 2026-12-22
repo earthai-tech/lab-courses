@@ -73,6 +73,6 @@ vérifier le résultat, les erreurs fréquentes, six exercices avec vérificatio
 fiche mémo et des lectures. Les données sont petites (moins de 3 Mo) et décrites dans
 [`data/README.md`](data/README.md).
 
-Le manuel couvre maintenant les cinq parties ; les annexes (glossaire, aide-mémoire, sources de données) viendront ensuite.
+Le manuel couvre maintenant ses six parties (0 à 5) ; les annexes (glossaire, aide-mémoire, sources de données) viendront ensuite.
 
 © 2026 Kouao Laurent Kouadio. Libre pour l'usage pédagogique ; pas d'usage commercial.
