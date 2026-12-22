@@ -4,6 +4,9 @@ Manuel **gratuit** qui accompagne le cours de data science géospatiale : il par
 programmation et suit le cours séance par séance. Chaque chapitre est un notebook à ouvrir dans
 Google Colab ou Jupyter ; un PDF rassemble les chapitres pour la lecture et l'impression.
 
+**Manuel complet en un seul PDF** (196 pages, table des matières, solutions des exercices impairs et annexes) :
+[`pdf/Manuel_complet.pdf`](pdf/Manuel_complet.pdf).
+
 ## Partie 0 · Python à partir de zéro
 
 | Chapitre | Notebook | Colab |
