@@ -57,11 +57,22 @@ Les trois chapitres utilisent un composite Sentinel-2 de Yamoussoukro fourni hor
 PDF de la partie 4 (25 pages) : [`pdf/Partie4_Montrer.pdf`](pdf/Partie4_Montrer.pdf).
 Les deux chapitres réutilisent les données des parties précédentes, sans accès au cloud.
 
+## Partie 5 · Du résultat à la décision
+
+| Chapitre | Notebook | Colab |
+| --- | --- | --- |
+| 11 Quatre études de cas : de la carte à la décision | [`5.1_Etudes_de_cas`](notebooks/5.1_Etudes_de_cas.ipynb) | [ouvrir](https://colab.research.google.com/github/earthai-tech/lab-courses/blob/main/manuels/data-science-geospatiale/notebooks/5.1_Etudes_de_cas.ipynb) |
+| 12 Données et physique : prévoir au-delà des mesures | [`5.2_Donnees_et_physique`](notebooks/5.2_Donnees_et_physique.ipynb) | [ouvrir](https://colab.research.google.com/github/earthai-tech/lab-courses/blob/main/manuels/data-science-geospatiale/notebooks/5.2_Donnees_et_physique.ipynb) |
+| 13 Mener son projet : de la question à la soutenance | [`5.3_Mener_son_projet`](notebooks/5.3_Mener_son_projet.ipynb) | [ouvrir](https://colab.research.google.com/github/earthai-tech/lab-courses/blob/main/manuels/data-science-geospatiale/notebooks/5.3_Mener_son_projet.ipynb) |
+
+PDF de la partie 5 (34 pages) : [`pdf/Partie5_Du_resultat_a_la_decision.pdf`](pdf/Partie5_Du_resultat_a_la_decision.pdf).
+Les études de cas utilisent trois extraits fournis hors ligne (MNT et WorldCover d'Abidjan et de Man, Hansen autour de Taï : 2,2 Mo en tout).
+
 Chaque chapitre suit le même plan : le problème, ce qu'il faut savoir, la méthode pas à pas, lire et
 vérifier le résultat, les erreurs fréquentes, six exercices avec vérification automatique (✅), une
 fiche mémo et des lectures. Les données sont petites (moins de 3 Mo) et décrites dans
 [`data/README.md`](data/README.md).
 
-La partie suivante (études de cas) viendra au fil du cours.
+Le manuel couvre maintenant les cinq parties ; les annexes (glossaire, aide-mémoire, sources de données) viendront ensuite.
 
 © 2026 Kouao Laurent Kouadio. Libre pour l'usage pédagogique ; pas d'usage commercial.
