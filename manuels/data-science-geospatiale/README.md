@@ -47,11 +47,21 @@ Le chapitre 5 ne demande pas de compte sur un supercalculateur : les mesures son
 PDF de la partie 3 (42 pages) : [`pdf/Partie3_Apprendre_et_douter.pdf`](pdf/Partie3_Apprendre_et_douter.pdf).
 Les trois chapitres utilisent un composite Sentinel-2 de Yamoussoukro fourni hors ligne (2,9 Mo) : pas besoin d'accès au cloud. Le chapitre 7 utilise PyTorch, déjà installé sur Colab (CPU suffisant).
 
+## Partie 4 · Montrer
+
+| Chapitre | Notebook | Colab |
+| --- | --- | --- |
+| 9 Principes de visualisation | [`4.1_Principes_de_visualisation`](notebooks/4.1_Principes_de_visualisation.ipynb) | [ouvrir](https://colab.research.google.com/github/earthai-tech/lab-courses/blob/main/manuels/data-science-geospatiale/notebooks/4.1_Principes_de_visualisation.ipynb) |
+| 10 Cartes thématiques, cartes interactives et tableaux de bord | [`4.2_Cartes_interactives_tableaux_de_bord`](notebooks/4.2_Cartes_interactives_tableaux_de_bord.ipynb) | [ouvrir](https://colab.research.google.com/github/earthai-tech/lab-courses/blob/main/manuels/data-science-geospatiale/notebooks/4.2_Cartes_interactives_tableaux_de_bord.ipynb) |
+
+PDF de la partie 4 (25 pages) : [`pdf/Partie4_Montrer.pdf`](pdf/Partie4_Montrer.pdf).
+Les deux chapitres réutilisent les données des parties précédentes, sans accès au cloud.
+
 Chaque chapitre suit le même plan : le problème, ce qu'il faut savoir, la méthode pas à pas, lire et
 vérifier le résultat, les erreurs fréquentes, six exercices avec vérification automatique (✅), une
 fiche mémo et des lectures. Les données sont petites (moins de 3 Mo) et décrites dans
 [`data/README.md`](data/README.md).
 
-Les parties suivantes (visualisation, études de cas) viendront au fil du cours.
+La partie suivante (études de cas) viendront au fil du cours.
 
 © 2026 Kouao Laurent Kouadio. Libre pour l'usage pédagogique ; pas d'usage commercial.
