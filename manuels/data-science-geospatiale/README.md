@@ -68,11 +68,23 @@ Les deux chapitres réutilisent les données des parties précédentes, sans acc
 PDF de la partie 5 (34 pages) : [`pdf/Partie5_Du_resultat_a_la_decision.pdf`](pdf/Partie5_Du_resultat_a_la_decision.pdf).
 Les études de cas utilisent trois extraits fournis hors ligne (MNT et WorldCover d'Abidjan et de Man, Hansen autour de Taï : 2,2 Mo en tout).
 
+## Annexes
+
+PDF des annexes (19 pages) : [`pdf/Annexes.pdf`](pdf/Annexes.pdf). Elles se lisent aussi en ligne :
+
+- [A · Glossaire](annexes/A_Glossaire.md) (193 termes, avec le terme anglais et le chapitre)
+- [B · Aide-mémoire Python](annexes/B_Aide_memoire_Python.md)
+- [C · Sources de données](annexes/C_Sources_de_donnees.md)
+- [D · Formules](annexes/D_Formules.md)
+- [E · Diagnostic des erreurs](annexes/E_Diagnostic_des_erreurs.md)
+
+Les solutions des exercices impairs sont à la fin du PDF de chaque partie.
+
 Chaque chapitre suit le même plan : le problème, ce qu'il faut savoir, la méthode pas à pas, lire et
 vérifier le résultat, les erreurs fréquentes, six exercices avec vérification automatique (✅), une
 fiche mémo et des lectures. Les données sont petites (moins de 3 Mo) et décrites dans
 [`data/README.md`](data/README.md).
 
-Le manuel couvre maintenant ses six parties (0 à 5) ; les annexes (glossaire, aide-mémoire, sources de données) viendront ensuite.
+Le manuel couvre maintenant ses six parties (0 à 5) et ses annexes.
 
 © 2026 Kouao Laurent Kouadio. Libre pour l'usage pédagogique ; pas d'usage commercial.
