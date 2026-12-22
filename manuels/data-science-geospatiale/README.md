@@ -36,12 +36,22 @@ Les chapitres 1.2 et 1.3 lisent les images Sentinel-2 et le MNT Copernicus direc
 PDF de la partie 2 (24 pages) : [`pdf/Partie2_Passer_a_l_echelle.pdf`](pdf/Partie2_Passer_a_l_echelle.pdf).
 Le chapitre 5 ne demande pas de compte sur un supercalculateur : les mesures sont fournies.
 
+## Partie 3 · Apprendre et douter
+
+| Chapitre | Notebook | Colab |
+| --- | --- | --- |
+| 6 Classer l'occupation du sol et valider honnêtement | [`3.1_Classification_validation_spatiale`](notebooks/3.1_Classification_validation_spatiale.ipynb) | [ouvrir](https://colab.research.google.com/github/earthai-tech/lab-courses/blob/main/manuels/data-science-geospatiale/notebooks/3.1_Classification_validation_spatiale.ipynb) |
+| 7 Réseaux de neurones convolutifs (CNN, U-Net) | [`3.2_Reseaux_neurones_convolutifs`](notebooks/3.2_Reseaux_neurones_convolutifs.ipynb) | [ouvrir](https://colab.research.google.com/github/earthai-tech/lab-courses/blob/main/manuels/data-science-geospatiale/notebooks/3.2_Reseaux_neurones_convolutifs.ipynb) |
+| 8 Incertitude et calibration | [`3.3_Incertitude_calibration`](notebooks/3.3_Incertitude_calibration.ipynb) | [ouvrir](https://colab.research.google.com/github/earthai-tech/lab-courses/blob/main/manuels/data-science-geospatiale/notebooks/3.3_Incertitude_calibration.ipynb) |
+
+PDF de la partie 3 (42 pages) : [`pdf/Partie3_Apprendre_et_douter.pdf`](pdf/Partie3_Apprendre_et_douter.pdf).
+Les trois chapitres utilisent un composite Sentinel-2 de Yamoussoukro fourni hors ligne (2,9 Mo) : pas besoin d'accès au cloud. Le chapitre 7 utilise PyTorch, déjà installé sur Colab (CPU suffisant).
+
 Chaque chapitre suit le même plan : le problème, ce qu'il faut savoir, la méthode pas à pas, lire et
 vérifier le résultat, les erreurs fréquentes, six exercices avec vérification automatique (✅), une
-fiche mémo et des lectures. Les données sont petites (moins de 1 Mo) et décrites dans
+fiche mémo et des lectures. Les données sont petites (moins de 3 Mo) et décrites dans
 [`data/README.md`](data/README.md).
 
-Les parties suivantes (apprentissage et incertitude,
-visualisation, études de cas) viendront au fil du cours.
+Les parties suivantes (visualisation, études de cas) viendront au fil du cours.
 
 © 2026 Kouao Laurent Kouadio. Libre pour l'usage pédagogique ; pas d'usage commercial.
